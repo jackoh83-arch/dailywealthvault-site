@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Wealth Vault — Budget tools that tell you WHEN, not just how much</title>
+<meta name="description" content="Paycheck-by-paycheck budget spreadsheets that assign every bill to a paycheck before its due date — and give every check a safe-to-spend number. Start with the free 1-Page Wealth Tracker.">
+<style>
+  :root{
+    --ink:#14231c; --ink2:#3d5548; --bg:#f7f5ef; --card:#ffffff;
+    --gold:#c9a227; --gold2:#a9861d; --green:#1e5c40; --green2:#17452f;
+    --line:#e3ddcc; --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:var(--green)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  header{background:var(--green2);color:#f3efe2}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+  .brand{font-size:1.35rem;letter-spacing:.04em;font-weight:bold}
+  .brand span{color:var(--gold)}
+  .nav a{color:#f3efe2;text-decoration:none;margin-left:22px;font-size:.98rem}
+  .nav a:hover{color:var(--gold)}
+  .hero{padding:64px 0 54px;text-align:center}
+  .hero h1{font-size:2.6rem;line-height:1.15;font-weight:bold;max-width:760px;margin:0 auto 16px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero p{font-size:1.15rem;color:#d9d2ba;max-width:640px;margin:0 auto 30px}
+  .btn{display:inline-block;padding:14px 30px;border-radius:999px;text-decoration:none;font-size:1.05rem;font-weight:bold}
+  .btn-gold{background:var(--gold);color:#221c05}
+  .btn-gold:hover{background:var(--gold2);color:#fff}
+  .btn-ghost{border:2px solid #d9d2ba;color:#f3efe2;margin-left:10px}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+  .hero .fineprint{margin-top:14px;font-size:.9rem;color:#b9b090}
+  section{padding:52px 0}
+  h2{font-size:1.8rem;text-align:center;margin-bottom:10px}
+  .sub{text-align:center;color:var(--ink2);max-width:620px;margin:0 auto 34px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 2px 10px rgba(20,35,28,.05)}
+  .card h3{font-size:1.25rem;margin-bottom:8px}
+  .card p{color:var(--ink2);font-size:.99rem;margin-bottom:14px}
+  .price{font-size:1.5rem;font-weight:bold;color:var(--green)}
+  .price s{color:#9a9584;font-size:1.05rem;font-weight:normal;margin-right:8px}
+  .card .btn{margin-top:8px;padding:11px 22px;font-size:.98rem}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{background:var(--green2)}
+  .tag{display:inline-block;background:#f1e8c8;color:#6d5710;border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:bold;letter-spacing:.03em;margin-bottom:12px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;text-align:center}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .step .n{font-size:2rem;color:var(--gold);font-weight:bold}
+  .step h3{margin:8px 0 6px;font-size:1.1rem}
+  .step p{color:var(--ink2);font-size:.95rem}
+  .band{background:var(--green2);color:#f3efe2;border-radius:var(--radius);padding:40px 30px;text-align:center}
+  .band h2{color:#fff}
+  .band p{color:#d9d2ba;max-width:560px;margin:0 auto 24px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--ink2);font-size:.92rem}
+  footer a{margin:0 10px}
+  @media (max-width:640px){ .hero h1{font-size:2rem} .btn-ghost{margin-left:0;margin-top:10px} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">DAILY <span>WEALTH</span> VAULT</div>
+      <nav>
+        <a href="#free">Free Tracker</a>
+        <a href="#flagship">The System</a>
+        <a href="#bundles">Bundles</a>
+        <a href="#join">Email List</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <h1>Every bill assigned to a paycheck <em>before</em> it's due. Every check gets a safe-to-spend number.</h1>
+      <p>Most budgets tell you how much you spent. Ours tell you <strong>when</strong> — which paycheck covers which bill, and exactly what is safe to spend in between.</p>
+      <a class="btn btn-gold" href="https://signup.dailywealthvault.com">Get the Free Tracker</a>
+      <a class="btn btn-ghost" href="https://jackoh5.gumroad.com/l/ultimate-paycheck-budget-spreadsheet">See the Full System — $9.99</a>
+      <div class="fineprint">Free tracker delivered by email. No spam, unsubscribe anytime.</div>
+    </div>
+  </div>
+</header>
+
+<section id="free">
+  <div class="wrap">
+    <h2>Start free: the 1-Page Wealth Tracker</h2>
+    <p class="sub">Every bill and every due date on one page — so nothing sneaks up on payday. Join the list and we'll email it right away, plus a code for 15% off your first order.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Join the list</h3><p>One email address. The tracker lands in your inbox within minutes.</p></div>
+      <div class="step"><div class="n">2</div><h3>List every bill once</h3><p>Name, amount, due date. Ten minutes, one time — then just keep it current.</p></div>
+      <div class="step"><div class="n">3</div><h3>See your month at a glance</h3><p>What is due, when it is due, and what each paycheck has to cover.</p></div>
+    </div>
+    <p style="text-align:center;margin-top:30px"><a class="btn btn-green" href="https://signup.dailywealthvault.com">Send My Free Tracker</a></p>
+  </div>
+</section>
+
+<section id="flagship" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2>The flagship: Ultimate Paycheck Budget Spreadsheet</h2>
+    <p class="sub">The full system the free tracker was built from. Built for people paid weekly or every two weeks — the people monthly budgets leave behind.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="tag">MOST POPULAR</div>
+        <h3>Ultimate Paycheck Budget Spreadsheet</h3>
+        <p>Every bill assigned to the paycheck before its due date. A Command Center that flags trouble before it happens, a debt payoff planner with your real debt-free date, savings goals, and a safe-to-spend number on every single check.</p>
+        <div class="price"><s>$19.99</s>$9.99 <span style="font-size:.9rem;color:var(--ink2)">with code FLAGSHIP</span></div>
+        <a class="btn btn-gold" href="https://jackoh5.gumroad.com/l/ultimate-paycheck-budget-spreadsheet">Get It on Gumroad</a>
+        <a class="btn btn-green" href="https://www.etsy.com/listing/4636745977">Get It on Etsy</a>
+      </div>
+      <div class="card">
+        <div class="tag">FREE FIRST</div>
+        <h3>Not sure yet? Start with the tracker.</h3>
+        <p>The free 1-Page Wealth Tracker is the first page of the system. Use it for a week. If it helps, the full spreadsheet picks up exactly where it leaves off — and your welcome email carries 15% off.</p>
+        <div class="price">$0</div>
+        <a class="btn btn-green" href="https://signup.dailywealthvault.com">Get the Free Tracker</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bundles">
+  <div class="wrap">
+    <h2>Bundles — the whole shelf, one price</h2>
+    <p class="sub">Every bundle is cheaper than its parts bought separately, and every tool works in Google Sheets and Excel.</p>
+    <div class="cards">
+      <div class="card"><h3>Beginner Budget Starter Bundle</h3><p>The essentials for a first real budget: planner, bill tracker, and savings starter.</p><div class="price">$34</div><a class="btn btn-green" href="https://jackoh5.gumroad.com/l/kzdrom">See the Bundle</a></div>
+      <div class="card"><h3>Debt Freedom Bundle</h3><p>The payoff planner plus the paycheck system — a date for debt-free, and the cash flow to hit it.</p><div class="price">$39</div><a class="btn btn-green" href="https://jackoh5.gumroad.com/l/bcfyb">See the Bundle</a></div>
+      <div class="card"><h3>Complete Money System</h3><p>Budgeting, bills, debt, and savings in one connected set.</p><div class="price">$49</div><a class="btn btn-green" href="https://jackoh5.gumroad.com/l/vwgvul">See the Bundle</a></div>
+      <div class="card"><h3>Peace of Mind Bundle</h3><p>Built for irregular income and tight months — buffers, bill maps, and breathing room.</p><div class="price">$49</div><a class="btn btn-green" href="https://jackoh5.gumroad.com/l/umomc">See the Bundle</a></div>
+      <div class="card"><h3>The Everything Bundle</h3><p>Every tool in the Vault, one download, one price. The best value on the shelf, full stop.</p><div class="price">$89</div><a class="btn btn-green" href="https://jackoh5.gumroad.com/l/qfupu">See the Bundle</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="join" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <h2>One short money tip, most weeks</h2>
+      <p>Plain English, no jargon, no hype — starting with the 3-Day Check, the 10-minute fix that finds the bill quietly setting up your next overdraft. Join free and the tracker is yours.</p>
+      <a class="btn btn-gold" href="https://signup.dailywealthvault.com">Join the Daily Wealth Vault List</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Questions about an order or a file? Email <a href="mailto:hello@dailywealthvault.com">hello@dailywealthvault.com</a> — a human reads it.</div>
+    <div style="margin-top:10px">
+      <a href="https://jackoh5.gumroad.com">Gumroad Store</a> ·
+      <a href="https://www.etsy.com/shop/DailyWealthVault">Etsy Shop</a> ·
+      <a href="https://www.instagram.com/dailywealthvault">Instagram</a> ·
+      <a href="https://www.pinterest.com/dailywealthvault">Pinterest</a>
+    </div>
+    <div style="margin-top:12px">© 2026 Daily Wealth Vault · Budget tools that tell you WHEN, not just how much.</div>
+  </div>
+</footer>
+
+</body>
+</html>
