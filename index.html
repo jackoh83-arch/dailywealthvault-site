@@ -55,6 +55,32 @@
   footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--ink2);font-size:.92rem}
   footer a{margin:0 10px}
   @media (max-width:640px){ .hero h1{font-size:2rem} .btn-ghost{margin-left:0;margin-top:10px} }
+
+  /* Val the Vault — animated mascot */
+  .val-wrap{width:190px;max-width:58vw;margin:0 auto 6px}
+  .val-wrap svg{width:100%;height:auto;display:block;overflow:visible}
+  .val-caption{font-size:.95rem;color:var(--gold);letter-spacing:.02em;margin-bottom:22px}
+  .val-body{transform-box:fill-box;transform-origin:50% 100%;animation:valBody 9s ease-in-out infinite}
+  .val-door{transform-box:fill-box;transform-origin:0% 50%;animation:valDoor 9s ease-in-out infinite}
+  .val-spill{animation:valSpill 9s ease-in-out infinite}
+  .val-eye{transform-box:fill-box;transform-origin:50% 50%;animation:valEyes 9s ease-in-out infinite}
+  .val-mouth-w{animation:valMouthW 9s ease-in-out infinite}
+  .val-mouth-p{animation:valMouthP 9s ease-in-out infinite}
+  .val-arm-l{transform-box:fill-box;transform-origin:50% 0%;animation:valArmL 9s ease-in-out infinite}
+  .val-arm-r{transform-box:fill-box;transform-origin:50% 0%;animation:valArmR 9s ease-in-out infinite}
+  .val-legs{animation:valLegs 9s ease-in-out infinite}
+  .val-burst{animation:valBurst 9s ease-in-out infinite}
+  @keyframes valBody{0%,100%{transform:translateY(0) scaleY(1)}10%{transform:translateY(-3px) scaleY(1)}20%{transform:translateY(0) scaleY(1)}30%{transform:translateY(-3px) scaleY(1)}40%{transform:translateY(0) scaleY(1)}47%{transform:translateY(2px) scaleY(.93)}50%{transform:translateX(-2px) scaleY(.96)}52%{transform:translateX(2px) scaleY(.96)}54%{transform:translateX(-2px) scaleY(.96)}56%{transform:translateX(2px) scaleY(.96)}58%{transform:translateX(0) scaleY(.95)}62%{transform:translateY(3px) scaleY(.88)}66%{transform:translateY(-2px) scaleY(1.03)}70%{transform:translateY(0) scaleY(1)}}
+  @keyframes valDoor{0%,42%{transform:scaleX(1) rotate(0deg)}47%{transform:scaleX(.86) rotate(-2deg)}52%{transform:scaleX(.7) rotate(-3deg)}57%{transform:scaleX(.55) rotate(-4deg)}61%{transform:scaleX(.9) rotate(-1deg)}63%{transform:scaleX(1) rotate(0deg)}100%{transform:scaleX(1) rotate(0deg)}}
+  @keyframes valSpill{0%,44%{opacity:0}52%{opacity:.5}57%{opacity:.85}61%{opacity:.1}63%,100%{opacity:0}}
+  @keyframes valEyes{0%,7%{transform:scaleY(1) scaleX(1)}8%{transform:scaleY(.1) scaleX(1)}9%,29%{transform:scaleY(1) scaleX(1)}30%{transform:scaleY(.1) scaleX(1)}31%,46%{transform:scaleY(1) scaleX(1)}47%,60%{transform:scaleY(1.45) scaleX(1.25)}63%,84%{transform:scaleY(1) scaleX(1)}85%{transform:scaleY(.1) scaleX(1)}86%,100%{transform:scaleY(1) scaleX(1)}}
+  @keyframes valMouthW{0%,46%{opacity:1}47%,62%{opacity:0}63%,100%{opacity:1}}
+  @keyframes valMouthP{0%,46%{opacity:0}47%,62%{opacity:1}63%,100%{opacity:0}}
+  @keyframes valArmL{0%,46%{transform:rotate(0deg)}50%{transform:rotate(38deg)}54%{transform:rotate(-14deg)}58%{transform:rotate(30deg)}63%,100%{transform:rotate(0deg)}}
+  @keyframes valArmR{0%,46%{transform:rotate(0deg)}50%{transform:rotate(-38deg)}54%{transform:rotate(14deg)}58%{transform:rotate(-30deg)}63%,100%{transform:rotate(0deg)}}
+  @keyframes valLegs{0%,48%{transform:translateX(0)}51%{transform:translateX(-2px)}54%{transform:translateX(2px)}57%{transform:translateX(-2px)}60%,100%{transform:translateX(0)}}
+  @keyframes valBurst{0%,61%{opacity:0}63%{opacity:1}68%,100%{opacity:0}}
+  @media (prefers-reduced-motion: reduce){ .val-body,.val-door,.val-spill,.val-eye,.val-mouth-w,.val-mouth-p,.val-arm-l,.val-arm-r,.val-legs,.val-burst{animation:none} }
 </style>
 </head>
 <body>
@@ -72,6 +98,50 @@
       </nav>
     </div>
     <div class="hero">
+      <div class="val-wrap" role="img" aria-label="Val the Vault, the Daily Wealth Vault mascot, guarding his door">
+        <svg viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="valDoorGrad" cx="42%" cy="38%" r="75%">
+              <stop offset="0%" stop-color="#eed268"/>
+              <stop offset="60%" stop-color="#d9b83a"/>
+              <stop offset="100%" stop-color="#c9a227"/>
+            </radialGradient>
+            <linearGradient id="valSpillGrad" x1="1" y1="0" x2="0" y2="0">
+              <stop offset="0%" stop-color="#ffd94d" stop-opacity=".95"/>
+              <stop offset="100%" stop-color="#ffd94d" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="120" cy="202" rx="72" ry="9" fill="rgba(0,0,0,.28)"/>
+          <polygon class="val-spill" points="70,66 6,92 6,148 70,158" fill="url(#valSpillGrad)" opacity="0"/>
+          <g class="val-legs">
+            <rect x="90" y="176" width="17" height="24" rx="7" fill="#17452f"/>
+            <rect x="133" y="176" width="17" height="24" rx="7" fill="#17452f"/>
+          </g>
+          <g class="val-body">
+            <rect class="val-arm-l" x="31" y="104" width="15" height="32" rx="7.5" fill="#1a6a5c"/>
+            <rect class="val-arm-r" x="194" y="104" width="15" height="32" rx="7.5" fill="#1a6a5c"/>
+            <rect x="45" y="28" width="150" height="156" rx="34" fill="#1f7a6d" stroke="#14524a" stroke-width="3"/>
+            <rect x="58" y="86" width="9" height="44" rx="4" fill="#8a6d14"/>
+            <g class="val-door">
+              <circle cx="122" cy="108" r="56" fill="url(#valDoorGrad)" stroke="#8a6d14" stroke-width="4"/>
+              <circle cx="122" cy="108" r="43" fill="none" stroke="rgba(90,66,4,.35)" stroke-width="2.5"/>
+              <circle class="val-eye" cx="104" cy="94" r="6.5" fill="#14231c"/>
+              <circle class="val-eye" cx="140" cy="94" r="6.5" fill="#14231c"/>
+              <circle cx="122" cy="112" r="10" fill="#a9861d" stroke="#8a6d14" stroke-width="2.5"/>
+              <circle cx="122" cy="112" r="3.5" fill="#5a4204"/>
+              <path class="val-mouth-w" d="M106,134 q5,-5 10,0 q5,5 10,0 q5,-5 10,0" fill="none" stroke="#14231c" stroke-width="3" stroke-linecap="round"/>
+              <ellipse class="val-mouth-p" cx="121" cy="136" rx="6" ry="9" fill="#14231c" opacity="0"/>
+            </g>
+            <g class="val-burst" opacity="0" stroke="#ffd94d" stroke-width="3.5" stroke-linecap="round">
+              <line x1="52" y1="52" x2="42" y2="40"/>
+              <line x1="188" y1="52" x2="198" y2="40"/>
+              <line x1="120" y1="20" x2="120" y2="6"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="val-caption">Meet Val. His only job is keeping the door shut till payday.</div>
+
       <h1>Every bill assigned to a paycheck <em>before</em> it's due. Every check gets a safe-to-spend number.</h1>
       <p>Most budgets tell you how much you spent. Ours tell you <strong>when</strong> — which paycheck covers which bill, and exactly what is safe to spend in between.</p>
       <a class="btn btn-gold" href="https://signup.dailywealthvault.com">Get the Free Tracker</a>
