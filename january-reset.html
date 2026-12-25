@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>January Reset — Where the Hell Did My Paycheck Go? | Daily Wealth Vault</title>
+<meta name="description" content="January Reset: the paycheck budget spreadsheet that assigns every bill to the paycheck before it's due. $9.99 with code FLAGSHIP (list $19.99) through Jan 10. Start free with the 1-Page Wealth Tracker.">
+<style>
+  :root{
+    --ink:#14231c; --ink2:#3d5548; --bg:#f7f5ef; --card:#ffffff;
+    --gold:#c9a227; --gold2:#a9861d; --green:#1C5B3D; --green2:#17452f;
+    --line:#e3ddcc; --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:var(--green)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .deadline{background:var(--gold);color:#221c05;text-align:center;font-weight:bold;padding:10px 16px;font-size:1rem;letter-spacing:.02em}
+  header{background:var(--green2);color:#f3efe2}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+  .brand{font-size:1.35rem;letter-spacing:.04em;font-weight:bold}
+  .brand span{color:var(--gold)}
+  .nav a{color:#f3efe2;text-decoration:none;font-size:.98rem}
+  .nav a:hover{color:var(--gold)}
+  .hero{padding:56px 0 48px;text-align:center}
+  .hero h1{font-size:2.5rem;line-height:1.15;font-weight:bold;max-width:780px;margin:0 auto 16px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero p{font-size:1.13rem;color:#d9d2ba;max-width:660px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:14px 30px;border-radius:999px;text-decoration:none;font-size:1.05rem;font-weight:bold}
+  .btn-gold{background:var(--gold);color:#221c05}
+  .btn-gold:hover{background:var(--gold2);color:#fff}
+  .btn-ghost{border:2px solid #d9d2ba;color:#f3efe2;margin-left:10px}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+  .hero .fineprint{margin-top:14px;font-size:.9rem;color:#b9b090}
+  .price-hero{font-size:1.6rem;font-weight:bold;color:#fff;margin-bottom:20px}
+  .price-hero s{color:#b9b090;font-size:1.1rem;font-weight:normal;margin-right:10px}
+  .price-hero .code{color:var(--gold)}
+  section{padding:52px 0}
+  h2{font-size:1.8rem;text-align:center;margin-bottom:10px}
+  .sub{text-align:center;color:var(--ink2);max-width:640px;margin:0 auto 34px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 2px 10px rgba(20,35,28,.05)}
+  .card h3{font-size:1.25rem;margin-bottom:8px}
+  .card p{color:var(--ink2);font-size:.99rem}
+  .tag{display:inline-block;background:#f1e8c8;color:#6d5710;border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:bold;letter-spacing:.03em;margin-bottom:12px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;text-align:center}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .step .n{font-size:2rem;color:var(--gold);font-weight:bold}
+  .step h3{margin:8px 0 6px;font-size:1.1rem}
+  .step p{color:var(--ink2);font-size:.95rem}
+  .band{background:var(--green2);color:#f3efe2;border-radius:var(--radius);padding:40px 30px;text-align:center}
+  .band h2{color:#fff}
+  .band p{color:#d9d2ba;max-width:580px;margin:0 auto 24px}
+  .band .price{font-size:1.5rem;font-weight:bold;color:#fff;margin-bottom:18px}
+  .band .price s{color:#b9b090;font-size:1.05rem;font-weight:normal;margin-right:8px}
+  .stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:center}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .stat .big{font-size:1.7rem;font-weight:bold;color:var(--green)}
+  .stat .big.bad{color:#8a4b1d}
+  .stat p{color:var(--ink2);font-size:.95rem;margin-top:6px}
+  .sample-note{text-align:center;color:var(--ink2);font-size:.88rem;max-width:640px;margin:18px auto 0}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--ink2);font-size:.92rem}
+  footer a{margin:0 10px}
+  @media (max-width:640px){ .hero h1{font-size:1.95rem} .btn-ghost{margin-left:0;margin-top:10px} .deadline{font-size:.92rem} }
+</style>
+</head>
+<body>
+
+<div class="deadline">JANUARY RESET — $9.99 with code FLAGSHIP ends Jan 10. After that, it's $19.99.</div>
+
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">DAILY <span>WEALTH</span> VAULT</div>
+      <nav><a href="https://dailywealthvault.com">All products</a></nav>
+    </div>
+    <div class="hero">
+      <h1>New year. Same paycheck. <em>Different plan.</em></h1>
+      <p>Resolutions die by February because motivation runs out. A system doesn't need motivation. This is the spreadsheet that assigns every bill to the paycheck that lands <strong>before</strong> it's due — so no check ever gets ambushed again.</p>
+      <div class="price-hero"><s>$19.99</s> $9.99 <span class="code">with code FLAGSHIP</span></div>
+      <a class="btn btn-gold" href="https://jackoh5.gumroad.com/l/ultimate-paycheck-budget-spreadsheet">Get the spreadsheet — $9.99</a>
+      <a class="btn btn-ghost" href="https://signup.dailywealthvault.com">Start free instead</a>
+      <div class="fineprint">Where the Hell Did My Paycheck Go? — Paycheck Budget Spreadsheet &amp; Planner · Google Sheets + Excel · Ends Jan 10</div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>The problem isn't how much. It's when.</h2>
+    <p class="sub">Rent is due on the 1st. Your check lands on the 6th. A normal budget calls that "covered" — and you're short anyway, paying a late fee for the privilege. We've been broke. This is the way out we built.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">THE MECHANIC</span>
+        <h3>Every bill gets a paycheck</h3>
+        <p>Tell it your paychecks and your bills once. It assigns each bill to the check that lands before its due date, splits the heavy ones across checks on purpose, and flags any bill no check can cover — before it bounces, not after.</p>
+      </div>
+      <div class="card">
+        <span class="tag">THE NUMBER</span>
+        <h3>One safe-to-spend number</h3>
+        <p>Every payday ends with a single honest answer: what's actually safe to spend from this check after everything assigned to it is covered. No mental math. No guessing. No Wednesday surprise.</p>
+      </div>
+      <div class="card">
+        <span class="tag">THE SETUP</span>
+        <h3>Five minutes, three steps</h3>
+        <p>Guided setup with a progress readout, a filled sample household you can poke at first, and a clean blank copy for your real numbers. You only ever type in the yellow cells — everything else is hands-off.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Same debts. Two very different dates.</h2>
+    <p class="sub">Inside the spreadsheet is a debt payoff planner. Paying minimums only is one pace. Rolling each freed payment into the next debt is another. Here's the filled sample household, both ways:</p>
+    <div class="stat-row">
+      <div class="stat">
+        <div class="big bad">2033</div>
+        <p>Debt-free date paying minimums only — $4,933.62 in interest along the way</p>
+      </div>
+      <div class="stat">
+        <div class="big">2029</div>
+        <p>Debt-free date on the payoff plan — $2,386.11 in interest. Roughly 4 years sooner, $2,547.51 less interest</p>
+      </div>
+      <div class="stat">
+        <div class="big">+$50/check</div>
+        <p>Add fifty bucks a check in the sample and the plan saves another $727. The sheet shows you the date move before you commit</p>
+      </div>
+    </div>
+    <p class="sample-note">Those are the sample household's numbers, printed in the file so you can watch every formula work before you type a thing. Your debts, your numbers — the math is the same.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>How the reset works</h2>
+    <p class="sub">No overhaul. No 40-tab monster. Three steps, one payday at a time.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Set it up once</h3>
+        <p>Pick your pay schedule, add your income, list your bills with their due dates. About five minutes.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Run the payday routine</h3>
+        <p>Every check: open the sheet, see what's assigned, see your safe-to-spend number. Ten minutes, tops.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Fix what it flags</h3>
+        <p>The built-in Fix-It Playbook names the exact fix — and the words to say — for every problem the sheet can find.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <h2>January pricing ends Jan 10</h2>
+      <p>Where the Hell Did My Paycheck Go? — Paycheck Budget Spreadsheet &amp; Planner. 13 tabs, Google Sheets + Excel, filled sample + your blank copy. When the window closes, the code closes with it.</p>
+      <div class="price"><s>$19.99</s> $9.99 with code FLAGSHIP</div>
+      <a class="btn btn-gold" href="https://jackoh5.gumroad.com/l/ultimate-paycheck-budget-spreadsheet">Get it for $9.99</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="free">
+  <div class="wrap">
+    <h2>Not ready? Start with the free one.</h2>
+    <p class="sub">The free 1-Page Wealth Tracker is the one-page version: next paycheck in, next bills out, one number left standing. It's free, it's fast, and it's the honest first step.</p>
+    <div style="text-align:center">
+      <a class="btn btn-gold" href="https://signup.dailywealthvault.com" style="background:var(--green);color:#fff">Get the free 1-Page Wealth Tracker</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Questions: <a href="mailto:hello@dailywealthvault.com">hello@dailywealthvault.com</a></p>
+    <p style="margin-top:8px">Daily Wealth Vault · Educational tools only — general information, not financial advice.</p>
+  </div>
+</footer>
+
+</body>
+</html>
